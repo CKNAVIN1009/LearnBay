@@ -1,0 +1,158 @@
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub
+$ git init
+Initialized empty Git repository in D:/devopgithub/.git/
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ ls
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ touch naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ ls
+naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ vi naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git add .
+warning: in the working copy of 'naveen.txt', LF will be replaced by CRLF the next time Git touches it
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git commit -m "firstcommit"
+[master (root-commit) 6900f0e] firstcommit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ ls
+naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ cat naveen.txt
+I am naveen here
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git branch
+* master
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git branch naveenbranch
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git branch
+* master
+  naveenbranch
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git checkout naveenbranch
+Switched to branch 'naveenbranch'
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git branch
+  master
+* naveenbranch
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ ls
+naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ ls
+naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ touch saturday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git add .
+gt
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git commit -m "dfd"
+[naveenbranch add4021] dfd
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 saturday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ ls
+naveen.txt  saturday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git branch saturdaybranch
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git branch
+  master
+* naveenbranch
+  saturdaybranch
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git branch saturdaybranch
+fatal: a branch named 'saturdaybranch' already exists
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git checkout saturdaybranch
+Switched to branch 'saturdaybranch'
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (saturdaybranch)
+$ ls
+naveen.txt  saturday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (saturdaybranch)
+$ touch sunday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (saturdaybranch)
+$ git add .
+g
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (saturdaybranch)
+$ git commit -m "dfdfd"
+[saturdaybranch a8995c2] dfdfd
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 sunday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (saturdaybranch)
+$ ls
+naveen.txt  saturday.txt  sunday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (saturdaybranch)
+$ git checkout naveenbranch
+Switched to branch 'naveenbranch'
+s
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ ls
+naveen.txt  saturday.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ git checkout master
+Switched to branch 'master'
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ ls
+naveen.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ touch master.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git add .
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git commit -m "dfd"
+[master e332195] dfd
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 master.txt
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (master)
+$ git checkout naveenbranch
+Switched to branch 'naveenbranch'
+
+NAVIN@DESKTOP-D8AAKPB MINGW64 /d/devopgithub (naveenbranch)
+$ ls
+naveen.txt  saturday.txt
+
